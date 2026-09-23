@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9137bfca84e924fea49b0684",
+  "owner": "juqvks",
+  "repo": "page-3db284cad3ace8785bfed0ce",
+  "title": "云朵",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3db284cad3ace8785bfed0ce",
+      "a": "云朵",
+      "b": "机场官网线路发布页",
+      "entity": "云朵",
+      "brand": "云朵",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "d5002b6a087e5771383e93d7ce9f411894e6d6696da7bd84e1f85bd3cc265e7a",
+      "content": {
+        "primary_entity": "云朵",
+        "keyword1": "云朵",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "在 Clash、Shadowrocket、Surge、V2rayN 或 OpenWrt 插件中填入订阅地址，即可完成设备接入。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选定套餐，按客户端文档导入订阅即可使用。",
+          "AI_CLOSING_TITLE": "选好套餐开始连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版、团队版三档订阅，覆盖 3 至 20 台设备同时在线。基础版每月 100GB 流量，旗舰版每月 300GB 并含 IPLC 专线游戏加速优化，团队版每月 1000GB 支持企业定制路由。节点覆盖常用地区，客户端适配 Clash、Shadowrocket、Surge、V2rayN 等主流软件，按设备系统选择对应客户端并导入订阅即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。同一时间在线的设备数量不能超过所选套餐上限，切换设备时退出旧设备连接即可。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版每月 300GB，团队版每月 1000GB。日常浏览和视频观看建议按每人每月 50GB 至 100GB 估算，按此选择套餐档位。",
+          "AI_FAQ_ANSWER_3": "Clash 的使用节奏是导入订阅、选择节点、按需切换，适合桌面端长期保持规则分流。Shadowrocket 和 Surge 在移动端配置更直观，V2rayN 适合 Windows 环境。",
+          "AI_FAQ_ANSWER_4": "按年付更划算：基础版 ¥150/年，旗舰版 ¥350/年，团队版 ¥850/年。流量需求稳定、设备数量不常变动时，直接选择年付可以减少续费操作。",
+          "AI_FAQ_ANSWER_5": "在客户端中删除旧订阅再重新导入新的订阅地址，节点和流量信息会同步更新。如果仍显示旧节点，检查是否开启了多个配置文件并切换到正确的那个。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与套餐续费。",
+          "AI_FAQ_QUESTION_1": "云朵订阅支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_2": "不同套餐的每月流量有什么区别？",
+          "AI_FAQ_QUESTION_3": "Clash 和 Shadowrocket 分别适合什么场景？",
+          "AI_FAQ_QUESTION_4": "月付和年付哪个更合适？",
+          "AI_FAQ_QUESTION_5": "更换设备后订阅需要重新配置吗？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从设备数量、每月流量和订阅周期三个方面对比，选择与日常使用匹配的套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按常用设备总数选档。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TEXT_2": "100GB、300GB、1000GB 三档月流量，重度流媒体用户建议旗舰版起步。",
+          "AI_FEATURE_TITLE_2": "按流量需求匹配",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付节省，年付价格分别为 ¥150、¥350、¥850。",
+          "AI_FEATURE_TITLE_3": "按订阅周期付费",
+          "AI_GUIDE_INTRO": "先确定套餐，再核对设备数量与系统，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "云朵提供基础版、旗舰版与团队版三档海外加速订阅，覆盖 3 至 20 台设备同时在线，适配 Clash、Shadowrocket、Surge、V2rayN 等主流客户端。按设备数量和流量需求选择套餐，导入订阅后即可使用。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选择套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "适配 Clash、Surge 等主流客户端",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量，在基础版、旗舰版、团队版中选择一档并完成订阅。",
+          "AI_STEP_TEXT_2": "确认设备系统，从 Clash、Shadowrocket、Surge、V2rayN 等客户端中选取对应版本。",
+          "AI_STEP_TEXT_3": "复制订阅地址粘贴到客户端，按文档完成导入并选择节点连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "云朵多设备订阅"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fphsgve.cn",
+    "host": "fphsgve.cn"
+  },
+  "file_hashes": {
+    "index.html": "24be5f0c16de597d2e01f6aa3cdff6a404860df479321cc2ec3b6176bb924a4e",
+    "sitemap.xml": "217a9f63a149a54af389192509915b0b6386d63cf7caaf2984fffba33f01266f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "b0cc409178f6f20bb082076100532bd2ccd796e11bb74296cd831ee562a0e430",
+    "robots.txt": "9935ae9deb56caad2ada063b674d32042dbb16c08bac8f029050bf2521fd0ca3",
+    "2d8c2a3a10f2add4050750370f42d676.txt": "dbf85be6093dd96185941346ab40e3ac05f83e1185839614ec3e79f38cbc20aa"
+  },
+  "revision": "96e2bafb9d71be8872264b436b5b5b6e53285ad86405d8437f76c8717062976f"
+}
